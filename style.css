@@ -8,7 +8,7 @@
     --text-sub: #64748b;
 }
 
-[data-theme=\"light\"] {
+[data-theme="light"] {
     --bg-body: #f8fafc;
     --bg-card: #ffffff;
     --border-card: rgba(0, 0, 0, 0.05);
@@ -17,19 +17,19 @@
 }
 
 /* Auto Phase Coloring */
-[data-env=\"auto\"][data-phase=\"morning\"] {
+[data-env="auto"][data-phase="morning"] {
     --bg-body: #f0f9ff;
 }
 
-[data-env=\"auto\"][data-phase=\"afternoon\"] {
+[data-env="auto"][data-phase="afternoon"] {
     --bg-body: #fffbeb;
 }
 
-[data-env=\"auto\"][data-phase=\"golden\"] {
+[data-env="auto"][data-phase="golden"] {
     --bg-body: #fff7ed;
 }
 
-[data-env=\"auto\"][data-phase=\"night\"] {
+[data-env="auto"][data-phase="night"] {
     --bg-body: #050505;
 }
 
@@ -54,7 +54,6 @@ body {
     color: var(--text-sub);
 }
 
-/* Floating XP Animation */
 .xp-float {
     position: fixed;
     pointer-events: none;
@@ -75,7 +74,6 @@ body {
     }
 }
 
-/* Workout Completed State - One Time Trigger */
 .workout-done {
     opacity: 0.3 !important;
     filter: grayscale(1) !important;

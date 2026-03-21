@@ -33,7 +33,9 @@ const BioSystem = {
 
     cycleEnv: function () {
         this.state.env = this.state.env === "auto" ? "manual" : "auto";
-        this.saveData(); this.updateUI();
+        this.saveData();
+        this.updateUI();
+        this.applyTheme(); // Tambahan wajib
     },
 
     toggleTheme: function () {
